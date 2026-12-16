@@ -1,0 +1,102 @@
+{
+  "rms_mm": 7.093,
+  "n_points": 8,
+  "residuals_mm": [
+    2.68,
+    10.8,
+    3.57,
+    11.05,
+    9.43,
+    2.11,
+    2.54,
+    6.62
+  ],
+  "loo_mm": [
+    3.07,
+    12.35,
+    4.08,
+    12.62,
+    10.78,
+    2.41,
+    2.91,
+    7.57
+  ],
+  "R_home": [
+    [
+      0.0951189,
+      -0.99092274,
+      0.09499748
+    ],
+    [
+      -0.99328619,
+      -0.10078922,
+      -0.05678088
+    ],
+    [
+      0.06584018,
+      -0.08895875,
+      -0.99385684
+    ]
+  ],
+  "t_home": [
+    146.0338,
+    33.7765,
+    245.6075
+  ],
+  "home_joints": {
+    "shoulder_pan": -3.999,
+    "shoulder_lift": -54.24,
+    "elbow_flex": 27.257,
+    "wrist_flex": 77.948,
+    "wrist_roll": 87.121,
+    "gripper": 3.34
+  },
+  "home_cmd": {
+    "shoulder_pan": -3.867,
+    "shoulder_lift": -55.283,
+    "elbow_flex": 26.016,
+    "wrist_flex": 78.135,
+    "wrist_roll": 87.1,
+    "gripper": 3.691
+  },
+  "rms_before_level_mm": 8.345,
+  "level_fix_deg": 5.61,
+  "note": "leveled with floor plane (RANSAC) at home",
+  "saved_at": "2026-12-14 17:24:22",
+  "roll_sign": -1,
+  "roll_check": {
+    "roll_moved_deg": 19.07,
+    "far_rot_deg": 16.27,
+    "far_inliers": 26,
+    "near_rot_deg": 0.3,
+    "near_inliers": 21,
+    "matches": 134,
+    "mask_rot_deg": 6.11,
+    "camera": "rotates_with_roll (background)",
+    "time": "2026-12-14 17:24:22"
+  },
+  "pan_sign": -1.0,
+  "pan_offset_mm": 4.5,
+  "R_gc": [
+    [
+      0.00396896,
+      -0.62686852,
+      0.77911495
+    ],
+    [
+      -0.99940626,
+      -0.02915254,
+      -0.01836468
+    ],
+    [
+      0.03422542,
+      -0.77857948,
+      -0.62661202
+    ]
+  ],
+  "t_gc": [
+    -64.8616,
+    14.3103,
+    84.086
+  ]
+}
