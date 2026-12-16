@@ -72,7 +72,16 @@
 
 ## 2. 시연 영상
 <!-- 아래 링크를 실제 영상 주소로 바꿔 주세요 -->
-> 🎬 **[시연 영상 보기](https://YOUR-VIDEO-LINK)**
+> 🎬 **[시연 영상 보기]**
+> 
+
+https://github.com/user-attachments/assets/cb5c2b13-0981-40b4-b89e-09693a5b8897
+
+
+
+https://github.com/user-attachments/assets/6aed2da3-c959-456f-a5b7-94e943d38868
+
+
 
 영상 구성
 1. 자동 분류 연속 동작 — 섞여 있는 블록·젠더를 맨 위부터 집어 왼쪽/오른쪽으로 분류
